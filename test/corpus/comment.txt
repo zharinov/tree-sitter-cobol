@@ -12,3 +12,18 @@ aaaaaa program-id. a.  ,,, ;;;                                          aaaaa
       (IDENTIFICATION)
       (DIVISION)
       (program_name))))
+
+====================================
+comment: sequence area truncated at end of file
+====================================
+aaaaaa identification division.
+aaaaaa program-id. a.
+aaa
+---
+
+(start
+  (program_definition
+    (identification_division
+      (IDENTIFICATION)
+      (DIVISION)
+      (program_name))))
