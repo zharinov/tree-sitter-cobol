@@ -8855,6 +8855,10 @@
           "named": true
         },
         {
+          "type": "LINE",
+          "named": true
+        },
+        {
           "type": "RECORD",
           "named": true
         },

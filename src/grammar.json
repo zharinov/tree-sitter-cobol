@@ -2950,6 +2950,19 @@
               ]
             },
             {
+              "type": "SEQ",
+              "members": [
+                {
+                  "type": "SYMBOL",
+                  "name": "LINE"
+                },
+                {
+                  "type": "SYMBOL",
+                  "name": "SEQUENTIAL"
+                }
+              ]
+            },
+            {
               "type": "SYMBOL",
               "name": "SEQUENTIAL"
             },
@@ -19565,7 +19578,7 @@
     },
     "AND_NE": {
       "type": "PATTERN",
-      "value": "[aA][nN][dD][ \\t]+(!=|[nN][oO][tT][ \\t]+[eE][qQ][uU][aA][lL]([ \\t]+[tT][oO])?)"
+      "value": "[aA][nN][dD][ \\t]+(!=|[nN][oO][tT][ \\t]+(=|[eE][qQ][uU][aA][lL]([ \\t]+[tT][oO])?))"
     },
     "OR_LT": {
       "type": "PATTERN",
@@ -19589,7 +19602,7 @@
     },
     "OR_NE": {
       "type": "PATTERN",
-      "value": "[oO][rR][ \\t]+(!=|[nN][oO][tT][ \\t]+[eE][qQ][uU][aA][lL]([ \\t]+[tT][oO])?)"
+      "value": "[oO][rR][ \\t]+(!=|[nN][oO][tT][ \\t]+(=|[eE][qQ][uU][aA][lL]([ \\t]+[tT][oO])?))"
     }
   },
   "extras": [
