@@ -901,3 +901,38 @@ collating sequence is
           file_name: (WORD)
           (collating_sequence_clause
             (WORD)))))))
+
+====================================
+organization is line sequential
+====================================
+       identification division.
+       program-id. input-file.
+       environment division.
+       input-output section.
+       file-control.
+           select in-file assign to 'input.dat'
+               organization is line sequential.
+---
+
+(start
+  (program_definition
+    (identification_division
+      (IDENTIFICATION)
+      (DIVISION)
+      (program_name))
+    (environment_division
+      (ENVIRONMENT)
+      (DIVISION)
+      (input_output_section
+        (INPUT_OUTPUT)
+        (SECTION)
+        (FILE_CONTROL)
+        (select_statement
+          (SELECT)
+          (WORD)
+          (assign_clause
+            (ASSIGN)
+            (string))
+          (organization_clause
+            (LINE)
+            (SEQUENTIAL)))))))
